@@ -1,0 +1,3 @@
+User_agent *
+Allow: /
+Sitemap: https://fithubindia.netlify.app/sitemap.xml

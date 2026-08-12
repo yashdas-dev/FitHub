@@ -1,0 +1,18 @@
+header{
+	background-color:cyan;
+	text-align:center;
+	color:black;
+	padding:20px;
+}
+
+nav{
+	background:black;
+	text-align:center;
+	padding:20px;
+}
+nav a{
+	 color:white;
+	 text-decoration:;
+	 margin:15px;
+	 font-size:22px;
+	 font-weight:bold;
