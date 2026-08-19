@@ -21,13 +21,13 @@ nav a{
   body{
 	background-color:#0B132B;
 	color:white;
-} */
+} 
 footer{
 	text-align:center;
 }
 
-/* Suppliments */
-.Creatine{				/* Creatine*/
+/* ==========Suppliments========== */
+.Creatine{				
 	display:flex;
 	justify-content:center;
 	gap:25px;
@@ -37,6 +37,10 @@ footer{
 	text-align:center;
 	font-family:times new roman;
 	font-size:30px;
+}
+
+.Creatine h4{
+	font-size:22px;
 }
 .Creatine .card{
 	background-color:#1C2541;
@@ -61,6 +65,10 @@ footer{
 	font-family:times new roman;
 	font-size:30px;
 }
+
+.Whey-Protein h4{
+	font-size:22px;
+}
 .Whey-Protein .card{
 	background-color:#1C2541;
 	width:300px;
@@ -83,6 +91,9 @@ footer{
 	text-align:center;
 	font-family:times new roman;
 	font-size:30px;
+}
+.Yeast-Protein h4{
+	font-size:22px;
 }
 .Yeast-Protein .card{
 	background-color:#1C2541;
@@ -107,6 +118,9 @@ footer{
 	font-family:times new roman;
 	font-size:30px;
 }
+.BCAA h4{
+	font-size:22px;
+}
 .BCAA .card{
 	background-color:#1C2541;
 	width:300px;
@@ -130,6 +144,9 @@ footer{
 	font-family:times new roman;
 	font-size:30px;
 }
+.Pre-Workout h4{
+	font-size:22px;
+}
 .Pre-Workout .card{
 	background-color:#1C2541;
 	width:300px;
@@ -139,7 +156,7 @@ footer{
 }
 .Pre-Workout .card img{
 	width:100%;
-	border-radius:8px;
+	bord.er-radius:8px;
 	margin-bottom:20px;
 }
 .Mass-Gainer{
@@ -153,6 +170,9 @@ footer{
 	font-family:times new roman;
 	font-size:30px;
 }
+.Mass-Gainer h4{
+	font-size:22px;
+}
 .Mass-Gainer .card{
 	background-color:#1C2541;
 	width:300px;
@@ -164,6 +184,154 @@ footer{
 	width:100%;
 	border-radius:8px;
 	margin-bottom:20px;
+} 
+
+
+/* ====== ACCESSORIES ========= */
+.Hand-Glove{						/* HAND GLOVES */
+	display:flex;
+	justify-content:center;
+	gap:25px;
+	flex-wrap:wrap;
+}
+.hand-glove{
+	text-align:center;
+	font-family:times new roman;
+	font-size:30px;
+}
+
+.Hand-Glove h4{
+	font-size:22px;
+}
+.Hand-Glove  .card{
+	background-color:#1C2541;
+	width:300px;
+	border-radius:10px;
+	padding:30px;
+	text-align:center;
+}
+.Hand-Glove .card img{
+	width:100%;
+	border-radius:8px;
+	margin-bottom:20px;
+}
+
+.Straps{
+	display:flex;					/* STRAPS */
+	justify-content:center;
+	gap:25px;
+	flex-wrap:wrap;
+}
+.straps{
+	text-align:center;
+	font-family:times new roman;
+	font-size:30px;
+}
+.Straps h4{
+	font-size:22px;
+}
+
+.Straps .card{
+	background-color:#1C2541;
+	width:300px;
+	border-radius:10px;
+	padding:30px;
+	text-align:center;
+}
+.Straps .card  img{
+	width:100%;
+	border-radius:8px;
+	margin-bottom:20px;
+}
+
+.Wrist{						/* Wrist Wraps*/
+	display:flex;
+	justify-content:center;
+	gap:25px;
+	flex-wrap:wrap;
+}
+.wrist{
+	text-align:center;
+	font-family:times new roman;
+	font-size:30px;
+}
+.Wrist h4{
+	font-size:22px;
+}
+.Wrist  .card{
+	background-color:#1C2541;
+	width:300px;
+	border-radius:10px;
+	padding:30px;
+	text-align:center;
+}
+.Wrist .card  img{
+	width:100%;
+	border-radius:8px;
+	margin-bottom:20px;
+}
+
+.Knee{										/* KNEE SUPPORT */
+	display:flex;
+	justify-content:center;
+	gap:25px;
+	flex-wrap:wrap;
+}
+.knee{
+	text-align:center;
+	font-family:times new roman;
+	font-size:30px;
+}
+.Knee h4{
+	font-size:22px;
+}
+.Knee  .card{
+	background-color:#1C2541;
+	width:300px;
+	border-radius:10px;
+	padding:30px;
+	text-align:center;
+}
+.Knee .card img{
+	width:100%;
+	border-radius:8px;
+	margin-bottom:20px;
+}
+
+.Belt{								/* WEIGHTLIFTING BELT*/
+	display:flex;
+	justify-content:center;
+	gap:25px;
+	flex-wrap:wrap;
+}
+.belt{
+	text-align:center;
+	font-family:times new roman;
+	font-size:30px;
+}
+.Belt h4{
+	font-size:22px;
+}
+.Belt .card{
+	background-color:#1C2541;
+	width:300px;
+	border-radius:10px;
+	padding:30px;
+	text-align:center;
+}
+.Belt .card img{
+	width:100%;
+	border-radius:8px;
+	margin-bottom:20px;
+}
+.card .price{
+	text-align:left;
+	font-family:arial;
+	color:orange;
+}
+.card .logo{
+	text-align:right;
+	color:green;
 }
 footer{
 	text-align:center;
