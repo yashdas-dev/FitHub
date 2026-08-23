@@ -333,6 +333,15 @@ footer{
 	text-align:right;
 	color:green;
 }
+.card .offer{
+	color:pink;
+	font-family:algerian;
+}
+.card:hover{
+	transform:translateY(-8px);
+
+    transition:0.3s;
+}
 footer{
 	text-align:center;
 }
