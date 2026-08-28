@@ -26,6 +26,20 @@ footer{
 	text-align:center;
 }
 
+/* ========= Crads and image structure ==============*/
+.card{
+	background-color:#1C2541;
+	width:300px;
+	border-radius:10px;
+	padding:30px;
+	text-align:center;
+}
+ .card img{
+	width:100%;
+	border-radius:8px;
+	margin-bottom:15px;
+}
+
 /* ==========Suppliments========== */
 .Creatine{				
 	display:flex;
@@ -42,18 +56,7 @@ footer{
 .Creatine h4{
 	font-size:22px;
 }
-.Creatine .card{
-	background-color:#1C2541;
-	width:300px;
-	border-radius:10px;
-	padding:30px;
-	text-align:center;
-}
-.Creatine .card img{
-	width:100%;
-	border-radius:8px;
-	margin-bottom:15px;
-}
+ 
 .Whey-Protein{
 	display:flex;
 	justify-content:center;
@@ -69,18 +72,7 @@ footer{
 .Whey-Protein h4{
 	font-size:22px;
 }
-.Whey-Protein .card{
-	background-color:#1C2541;
-	width:300px;
-	border-radius:10px;
-	padding:30px;
-	text-align:center;
-}
-.Whey-Protein .card img{
-	width:100%;
-	border-radius:8px;
-	margin-bottom:15px;
-}
+
 .Yeast-Protein{
 	display:flex;
 	justify-content:center;
@@ -95,18 +87,7 @@ footer{
 .Yeast-Protein h4{
 	font-size:22px;
 }
-.Yeast-Protein .card{
-	background-color:#1C2541;
-	width:300px;
-	border-radius:10px;
-	padding:30px;
-	text-align:center;
-}
-.Yeast-Protein .card img{
-	width:100%;
-	border-radius:8px;
-	margin-bottom:15px;
-}
+
 .BCAA{
 	display:flex;
 	justify-content:center;
@@ -121,18 +102,8 @@ footer{
 .BCAA h4{
 	font-size:22px;
 }
-.BCAA .card{
-	background-color:#1C2541;
-	width:300px;
-	border-radius:10px;
-	padding:30px;
-	text-align:center;
-}
-.BCAA .card img{
-	width:100%;
-	border-radius:8px;
-	margin-bottom:15px;
-}
+
+
 .Pre-Workout{
 	display:flex;
 	justify-content:center;
@@ -147,18 +118,7 @@ footer{
 .Pre-Workout h4{
 	font-size:22px;
 }
-.Pre-Workout .card{
-	background-color:#1C2541;
-	width:300px;
-	border-radius:10px;
-	padding:30px;
-	text-align:center;
-}
-.Pre-Workout .card img{
-	width:100%;
-	bord.er-radius:8px;
-	margin-bottom:20px;
-}
+
 .Mass-Gainer{
 	display:flex;
 	justify-content:center;
@@ -173,18 +133,6 @@ footer{
 .Mass-Gainer h4{
 	font-size:22px;
 }
-.Mass-Gainer .card{
-	background-color:#1C2541;
-	width:300px;
-	border-radius:10px;
-	padding:30px;
-	text-align:center;
-}
-.Mass-Gainer .card img{
-	width:100%;
-	border-radius:8px;
-	margin-bottom:20px;
-} 
 
 
 /* ====== ACCESSORIES ========= */
@@ -203,18 +151,7 @@ footer{
 .Hand-Glove h4{
 	font-size:22px;
 }
-.Hand-Glove  .card{
-	background-color:#1C2541;
-	width:300px;
-	border-radius:10px;
-	padding:30px;
-	text-align:center;
-}
-.Hand-Glove .card img{
-	width:100%;
-	border-radius:8px;
-	margin-bottom:20px;
-}
+
 
 .Straps{
 	display:flex;					/* STRAPS */
@@ -231,18 +168,7 @@ footer{
 	font-size:22px;
 }
 
-.Straps .card{
-	background-color:#1C2541;
-	width:300px;
-	border-radius:10px;
-	padding:30px;
-	text-align:center;
-}
-.Straps .card  img{
-	width:100%;
-	border-radius:8px;
-	margin-bottom:20px;
-}
+
 
 .Wrist{						/* Wrist Wraps*/
 	display:flex;
@@ -257,18 +183,6 @@ footer{
 }
 .Wrist h4{
 	font-size:22px;
-}
-.Wrist  .card{
-	background-color:#1C2541;
-	width:300px;
-	border-radius:10px;
-	padding:30px;
-	text-align:center;
-}
-.Wrist .card  img{
-	width:100%;
-	border-radius:8px;
-	margin-bottom:20px;
 }
 
 .Knee{										/* KNEE SUPPORT */
@@ -285,18 +199,7 @@ footer{
 .Knee h4{
 	font-size:22px;
 }
-.Knee  .card{
-	background-color:#1C2541;
-	width:300px;
-	border-radius:10px;
-	padding:30px;
-	text-align:center;
-}
-.Knee .card img{
-	width:100%;
-	border-radius:8px;
-	margin-bottom:20px;
-}
+
 
 .Belt{								/* WEIGHTLIFTING BELT*/
 	display:flex;
@@ -311,18 +214,6 @@ footer{
 }
 .Belt h4{
 	font-size:22px;
-}
-.Belt .card{
-	background-color:#1C2541;
-	width:300px;
-	border-radius:10px;
-	padding:30px;
-	text-align:center;
-}
-.Belt .card img{
-	width:100%;
-	border-radius:8px;
-	margin-bottom:20px;
 }
 .card .price{
 	text-align:left;
