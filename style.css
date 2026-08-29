@@ -5,18 +5,26 @@ header.index{
 	color:white;
 	padding:20px;
 }
-
+html{
+	scroll-behavior:smooth;
+}
 nav{
 	
 	text-align:center;
+	background-color:#1C2541;
 	padding:20px;
+	border-radius:20px;
+	
 }
 nav a{
 	 color:white;
-	 text-decoration:;
 	 margin:15px;
-	 font-size:22px;
+	 font-size:20px;
 	 font-weight:bold;
+	 font-family:arial;
+}
+nav a:hover{
+	color:#FF6B35;
 }
   body{
 	background-color:#0B132B;
