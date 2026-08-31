@@ -241,6 +241,18 @@ footer{
 
     transition:0.3s;
 }
+
+/* ============= Contact Us ============== */
+#contact {
+	h3{
+		text-align:center;
+		font-size:25px;
+	}
+	p{
+		text-align:center;
+	}
+}
+
 footer{
 	text-align:center;
 }
