@@ -8,13 +8,39 @@ header.index{
 html{
 	scroll-behavior:smooth;
 }
+/* =========== Hearder ============ */
+.index{
+	display:flex;
+	justify-content:space-between;
+}
+.index img{
+	width:200px;
+}
+a:link{
+	text-decoration:none;
+}
+.hero h1{
+	text-align:center;
+	color:#0B132B;
+}
+.hero span{
+	color:#FF6B35;
+}
+.searchbar{
+	text-align:center;
+}
+.herobtns{
+	text-align:center;
+	margin-top: 15px;
+}
+.herobtns a{
+	
+	margin-right:20px;
+
+}
 nav{
 	
 	text-align:center;
-	background-color:#1C2541;
-	padding:20px;
-	border-radius:20px;
-	
 }
 nav a{
 	 color:white;
@@ -26,6 +52,10 @@ nav a{
 nav a:hover{
 	color:#FF6B35;
 }
+nav{
+	text-align:right;
+}
+
   body{
 	background-color:#0B132B;
 	color:white;
@@ -34,6 +64,12 @@ footer{
 	text-align:center;
 }
 
+/* ============== Hero ==============*/
+
+.hero h1{
+	color:white;
+	font-size:60px;
+}
 /* ========= Crads and image structure ==============*/
 .card{
 	background-color:#1C2541;
@@ -256,3 +292,22 @@ footer{
 footer{
 	text-align:center;
 }
+
+/* for mobile layout */
+@media screen and (max-width:768px) {
+	.index{
+		display:flex;
+		flex-direction:column;
+		align-items:center;
+	}
+	
+	nav{
+		display:flex;
+		flex-direction:column;
+		align-items:center;
+	}
+	
+	
+	
+}
+		
