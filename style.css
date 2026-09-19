@@ -81,55 +81,6 @@ footer{
 button{
 	font-size:20px;
 }
-/* /* 1. The Outer Container Block */ */
-/* .searchbar { */
-  /* display: flex; */
-  /* align-items: center; */
-  /* background-color: #1e293b; /* Premium slate-dark interior */ */
-  /* border: 1px solid #334155; /* Subtle border framing */ */
-  /* border-radius: 50px;      /* Creates a smooth, modern capsule shape */ */
-  /* padding: 8px 12px;        /* Internal padding to give elements breathing room */ */
-  /* width: 100%; */
-  /* max-width: 600px;         /* Makes the search bar wide and prominent */ */
-  /* margin: 20px auto;        /* Centers the component on your page */ */
-  /* box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25); /* Adds a soft drop shadow depth */ */
-  /* transition: all 0.2s ease; */
-/* } */
-
-
-
-/* /* 2. The Text Input Area */ */
-/* .searchbar input { */
-  /* flex: 1;                  /* Tells the input box to stretch and fill all space */ */
-  /* background: transparent;  /* Removes the default bright white box background */ */
-  /* border: none;             /* Strips out the harsh default double-border */ */
-  /* outline: none;            /* Removes the ugly default browser blue ring */ */
-  /* color: #ffffff;           /* Crisp white typing text */ */
-  /* font-size: 1.15rem;       /* Large, clean, highly legible placeholder size */ */
-  /* padding: 12px 16px;       /* Adds generous internal height */ */
-/* } */
-
-
-
-/* /* 3. The Pill Search Button */ */
-/* .searchbar button { */
-  /* background-color: #ffffff; /* Solid high-contrast background */ */
-  /* color: #0f172a;           /* Deep dark text color for perfect readability */ */
-  /* border: none;             /* Clears default retro browser border buttons */ */
-  /* border-radius: 50px;      /* Pill-shaped companion match */ */
-  /* padding: 12px 32px;       /* Wide, generous clickable cursor space */ */
-  /* font-size: 1rem; */
-  /* font-weight: 700;         /* Thick bold typography impact */ */
-  /* cursor: pointer;          /* Changes mouse cursor to pointer icon on hover */ */
-  /* transition: all 0.2s ease-in-out; */
-/* } */
-
-/* /* Interactive Hover state animation */ */
-/* .searchbar button:hover { */
-  /* background-color: #ff4500; /* Transforms to matching brand accent color */ */
-  /* color: #ffffff; */
-/* } */
-
 
 
 /* ============== Hero ==============*/
@@ -341,21 +292,97 @@ button{
 	font-size:22px;
 }
 
+/*================ Gallery =================*/
 
+.card-gallery{
+	background-color:#1C2541;
+	width:300px;
+	border-radius:10px;
+	padding:25px;
+	text-align:center;
+	margin-bottom:-10px;
+}
+.card-gallery img{
+	width:100%;
+	border-radius:8px;
+	margin-bottom:15px;
+	margin-top:15px;
+}
+	
+.gallery h3{
+	text-align:center;
+	font-size:40px;
+	font-weight:bold;
+	font-style:italic;
+}
+.equip{
+	display:flex;
+	justify-content:center;
+	gap:25px;
+	padding:10px;
+	flex-wrap:wrap;
+}
+
+.group{
+	display:flex;
+	justify-content:center;
+	gap:25px;
+	margin-top:20px;
+	padding:10px;
+	flex-wrap:wrap;
+}
+
+.gym{
+	display:flex;
+	justify-content:center;
+	gap:25px;
+	margin-top:20px;
+	padding:10px;
+	flex-wrap:wrap;
+}
+
+.product{
+	display:flex;
+	justify-content:center;
+	gap:25px;
+	margin-top:20px;
+	padding:10px;
+	flex-wrap:wrap;
+}
+
+.down {
+	text-align:center;
+	font-size:20px;
+	font-weight:600;
+	margin-top:12px;
+	margin-bottom:16px;
+
+}
 
 /* ============= Contact Us ============== */
-#contact {
-	h3{
-		text-align:center;
-		font-size:25px;
-	}
-	p{
-		text-align:center;
-	}
+#contact{
+	background: #0a0e1d;
+	text-align:center;
+	padding-bottom:20px;
+	padding-top:5px;
+	margin-left:-7px;
 }
+#contact h3{
+	font-weight:700;
+	font-size:32px;
+	margin-top:24px;
+}
+
 
 footer{
 	text-align:center;
+	background:#0a0e1d; 
+	padding:5px;
+	margin-left:-7px;
+	border-top: 1px solid #232c4a; 
+}
+footer h4{
+	font-size:15px;
 }
 
 /* for mobile layout */
@@ -371,7 +398,6 @@ footer{
 		flex-direction:column;
 		align-items:center;
 	}
-	
 	
 	
 }
