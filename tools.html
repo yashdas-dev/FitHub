@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title> FITHUB - Tools| BMI, Maintainance Calorie Calculator </title>
+<meta name="description" content="Use FitHub's free fitness tools to calculate your BMI, daily maintenance calories, and protein intake needs based on your goals">
+<meta name="keywoards" content=" BMI Calculator, Maintenance Weight, Protein Intake Calculator, Fitness Tools, FitHub, Calorie Calculator "> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="index">
+	<img src="images/fithub_logo.png" alt="Fithub Logo." fetchpriority="high">
+	
+<nav>
+	<a href="index.html"> Home </a>
+	<a href="about.html"> About </a> 
+	<a href="gym.html"> Gym Finder </a> 
+	<a href="gallery.html"> Gallery </a>
+	<a href="supplement.html"> Supplements for You </a>
+	<a href="accessories.html">Accessories </a>
+	<a href="#contact"> Contact Us </a>
+	<a href="#"> Sign/Log In </a>
+</nav>
+</header>
+
+<div class="tool">
+	<div class="part1">
+		<div class="BMI">
+			<div class="card">
+				<div class="top">
+					<div class="offer"> Free Tool </div>
+					<div class="logo"> Fit<span>Hub</span> </div>
+				</div>
+				<div class="bmi"> BMI Calculator </div>
+				<div class="up"> Calculate your body mass index </div>
+				<h2> Enter your details </h2>
+				<label for="age"> Age: </label><br>
+				<input type="number" id ="age" placeholder="Enter your age" ><br><br>
+				<label> Gender:</label><br>
+				<input type="radio" name="gender" value="Male">
+				<label> Male </label>
+				<input type="radio" name="gender" value="Female">
+				<label> Female </label><br><br>
+				<label for="height"> Height (cm): </label><br>
+				<input type="number" id="height" placeholder="Example. 170" ><br><br>
+				<label for="weight"> Weight (kg): </label><br>
+				<input type="number" id="weight" placeholder="Example. 70kg"><br><br>
+				<button class="check"> Calculate BMI </button>
+				<div class="describe">
+					<h3> BMI Categories </h3>
+					<p>Underweight: Below 18.5</p>
+					<p>Normal Weight: 18.5 - 24.9</p>
+					<p>Overweight: 25.0 - 29.9</p>
+					<p>Obese: 30.0 and above</p>
+				</div>
+			</div>
+		</div>
+		
+		<div class="Calorie">
+			<div class="card">
+				<div class="top">
+					<div class="offer"> Free Tool </div>
+					<div class="logo"> Fit<span>Hub</span> </div>
+				</div>
+				<div class="calorie"> Maintainance Calorie Calculator </div>
+				<div class="up"> Calculate your daily maintenance calories </div>
+				<h2> Enter your details </h2>
+				<label for="age"> Age: </label><br>
+				<input type="number" id ="age" placeholder="Enter your age" ><br><br>
+				<label> Gender:</label><br>
+				<input type="radio" name="gender" value="Male">
+				<label> Male </label>
+				<input type="radio" name="gender" value="Female">
+				<label> Female </label><br><br>
+				<label for="height"> Height (cm): </label><br>
+				<input type="number" id="height" placeholder="Example. 170" ><br><br>
+				<label for="weight"> Weight (kg): </label><br>
+				<input type="number" id="weight" placeholder="Example. 70kg"><br><br>
+				<label>Activity Amount:</label><br>
+				<input type="radio" name="activity" value="light"> Light<br>
+				<input type="radio" name="activity" value="moderate"> Moderate<br>
+				<input type="radio" name="activity" value="active"> Active<br>
+				<input type="radio" name="activity" value="veryactive"> Very Active<br>
+				<button class="check"> Calculate Calorie </button>
+				<div class="final">
+					<h3> Your Maintainance Calorie is </h3>
+					<p> -- kcal/day </p>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<div class="part2">
+		<div class="Protein-intake">
+			<div class="card">
+				<div class="top">
+					<div class="offer"> Free Tool </div>
+					<div class="logo"> Fit<span>Hub</span> </div>
+				</div>
+				<div class="protein-intake"> Protein Intake Calculator </div>
+				<div class="up"> Calculate your daily protein intake </div>
+				<h2> Enter your details </h2>
+				<label for="age"> Age: </label><br>
+				<input type="number" id ="age" placeholder="Enter your age" ><br><br>
+				<label> Gender:</label><br>
+				<input type="radio" name="gender" value="Male">
+				<label> Male </label>
+				<input type="radio" name="gender" value="Female">
+				<label> Female </label><br><br>
+				<label for="height"> Height (cm): </label><br>
+				<input type="number" id="height" placeholder="Example. 170" ><br><br>
+				<label for="weight"> Weight (kg): </label><br>
+				<input type="number" id="weight" placeholder="Example. 70kg"><br><br>
+				<label>Activity Amount:</label><br>
+				<input type="radio" name="activity" value="light"> Light<br>
+				<input type="radio" name="activity" value="moderate"> Moderate<br>
+				<input type="radio" name="activity" value="active"> Active<br>
+				<input type="radio" name="activity" value="veryactive"> Very Active<br>
+
+				<button class="check"> Calculate Protein </button>
+				<div class="final">
+					<h3> Your required protein intake </h3>
+					<p> -- g/day </p>
+				</div>
+			</div>
+		</div>
+	
+		<div class="Fat-intake">
+			<div class="card">
+				<div class="top">
+					<div class="offer"> Free Tool </div>
+					<div class="logo"> Fit<span>Hub</span> </div>
+				</div>
+				<div class="carbohydrate"> Carbohydrate Intake Calculator </div>
+				<div class="up"> Calculate your daily carbohydrate intake </div>
+				<h2> Enter your details </h2>
+				<label for="age"> Age: </label><br>
+				<input type="number" id ="age" placeholder="Enter your age" ><br><br>
+				<label> Gender:</label><br>
+				<input type="radio" name="gender" value="Male">
+				<label> Male </label>
+				<input type="radio" name="gender" value="Female">
+				<label> Female </label><br><br>
+				<label for="height"> Height (cm): </label><br>
+				<input type="number" id="height" placeholder="Example. 170" ><br><br>
+				<label for="weight"> Weight (kg): </label><br>
+				<input type="number" id="weight" placeholder="Example. 70kg"><br><br>
+				<label>Activity Amount:</label><br>
+				<input type="radio" name="activity" value="light"> Light<br>
+				<input type="radio" name="activity" value="moderate"> Moderate<br>
+				<input type="radio" name="activity" value="active"> Active<br>
+				<input type="radio" name="activity" value="veryactive"> Very Active<br>
+				<button class="check"> Calculate Carbohydrate </button>
+				<div class="final">
+					<h3> Your required carbohydrate intake </h3>
+					<p> -- g/day </p>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+	
+<section id="contact">
+<h3> Contact us </h3>
+<p> Fit Hub HQ, 2nd Floor, Chogm Road, Porvorim , Goa–403501 </p>
+<p>  +91 98765 43210 </p>
+<p> info@fithub.com </p>
+</section>
+<footer>
+	<h4>© 2026 FitHub </h4>
+</footer>
+		
+		
+		
+	
+
+
+	

@@ -1,3 +1,3 @@
 User agent *
 Allow: /
-Sitemap: https://fithubindia.netlify.app/sitemap.xml
+Sitemap: https://fithubindia.netlify.app/Sitemap.xml

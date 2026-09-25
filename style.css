@@ -532,6 +532,114 @@ h4{
 	font-style:italic;
 	margin-bottom:16px;
 }
+
+/* ============= Tools ===================*/
+
+.tool{
+	padding:14px;
+}
+.tool .card{
+	text-align:left;
+}
+.part1{
+	display:flex;
+	gap:40px;
+	flex-wrap:wrap;
+	justify-content:center;
+}
+.part2{
+	display:flex;
+	gap:40px;
+	flex-wrap:wrap;
+	justify-content:center;
+	margin-top:25px;
+	margin-bottom:30px;
+}
+
+.bmi, .calorie, .protein-intake, .carbohydrate {
+    font-weight: bold;
+    font-family: times new roman;
+    font-size: 20px;
+    color: #f3f4f8;
+    margin-top: 6px;
+}
+.up {
+    color: #8c93ab;
+    font-size: 15px;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+	
+.card h2{
+	font-size:18px;
+	color:#f3f4f8;
+	margin: 20px  14px;
+}
+.card label{
+	font-size:16px;
+	color:#c7cbdc;
+	font-weight:bold;
+	text-align:left;
+	
+}
+.card input {
+    background: #0a0e1d;
+    border: 1px solid #232c4a;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-family: times new roman;
+    font-size: 16px;
+    margin-top: 6px;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: left;
+}
+.card input::placeholder{
+	color:white;
+}
+.card input[type="radio"] {
+    accent-color: #e8652f;
+    margin-right: 4px;
+    width: auto;
+}
+
+.check {
+    padding: 8px 20px;
+    background: #ff6b35;
+    color: white;
+    font-weight: bold;
+    font-family: times new roman;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+.check:hover {
+    background: #e8652f;
+}
+.describe, .final {
+    text-align: center;
+    background: #0a0e1d;
+    border: 1px solid #232c4a;
+    border-radius: 8px;
+    padding: 16px;
+    margin-top: 20px;
+}
+.describe h3, .final h3{
+	font-size:20px;
+	color: #c7cbdc;
+	margin-bottom:8px;
+}
+.describe p{
+	font-size:17px;
+	margin-top:8px;
+}
+.final p{
+	font-size:20px;
+	color:#f0895a;
+	margin:0;
+}
 /* ============= Contact Us ============== */
 #contact{
 	background: #0a0e1d;
@@ -582,7 +690,7 @@ footer h4{
 		flex-wrap:wrap;
 	}
 		
-	
-	
+
+}
 }
 		
