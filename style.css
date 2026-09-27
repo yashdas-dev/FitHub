@@ -196,6 +196,56 @@ button{
 	font-weight:bold;
 	background:#1C2541;
 }
+
+/* ========================== About Us =================*/
+.about-head{
+	text-align:center;
+	margin-bottom:50px;
+}
+.about-head h1{
+	font-size:37px;
+	margin-bottom:10px;
+}
+.about-head h1 span{
+		color:#ff6b35;
+}
+.about-head p{
+	font-size:19px;
+	font-style:italic;
+	color:#c7cbdc;
+}
+.about-cards{
+	background:#111629;
+	border:1px solid #232c4a;
+	border-radius:8px;
+	padding:25px;
+	margin-bottom:15px;
+}
+.about-cards h2{
+	color: #ff6b35;
+	font-size:25px;
+	margin-bottom:12px;
+}
+.about-cards p{
+	font-size:18px;
+	color:#c7cbdc;
+}	
+.about-cards ul {
+    list-style: none;
+    padding:0;
+}
+.about-cards li{
+	font-size: 18px;
+    color: #c7cbdc;
+    margin-bottom: 10px;
+}
+.about-cards  strong{
+	color:#ff6b35;
+}
+	
+
+ 
+
 /* ============== Title of each Suppliments / Accessories =========== */
 .heading {
 	text-align:center;

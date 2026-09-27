@@ -2,8 +2,9 @@
 <html lang="en">
 <head>
 <title> FITHUB - Tools| BMI, Maintainance Calorie Calculator </title>
+<meta charset="UTF-8">
 <meta name="description" content="Use FitHub's free fitness tools to calculate your BMI, daily maintenance calories, and protein intake needs based on your goals">
-<meta name="keywoards" content=" BMI Calculator, Maintenance Weight, Protein Intake Calculator, Fitness Tools, FitHub, Calorie Calculator "> 
+<meta name="keywords" content=" BMI Calculator, Maintenance Weight, Protein Intake Calculator, Fitness Tools, FitHub, Calorie Calculator "> 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -19,7 +20,6 @@
 	<a href="supplement.html"> Supplements for You </a>
 	<a href="accessories.html">Accessories </a>
 	<a href="#contact"> Contact Us </a>
-	<a href="#"> Sign/Log In </a>
 </nav>
 </header>
 
@@ -34,17 +34,17 @@
 				<div class="bmi"> BMI Calculator </div>
 				<div class="up"> Calculate your body mass index </div>
 				<h2> Enter your details </h2>
-				<label for="age"> Age: </label><br>
-				<input type="number" id ="age" placeholder="Enter your age" ><br><br>
+				<label for="bmi-age"> Age: </label><br>
+				<input type="number" id ="bmi-age" placeholder="Enter your age" ><br><br>
 				<label> Gender:</label><br>
 				<input type="radio" name="gender" value="Male">
 				<label> Male </label>
 				<input type="radio" name="gender" value="Female">
 				<label> Female </label><br><br>
-				<label for="height"> Height (cm): </label><br>
-				<input type="number" id="height" placeholder="Example. 170" ><br><br>
-				<label for="weight"> Weight (kg): </label><br>
-				<input type="number" id="weight" placeholder="Example. 70kg"><br><br>
+				<label for="bmi-height"> Height (cm): </label><br>
+				<input type="number" id="bmi-height" placeholder="Example. 170" ><br><br>
+				<label for="bmi-weight"> Weight (kg): </label><br>
+				<input type="number" id="bmi-weight" placeholder="Example. 70kg"><br><br>
 				<button class="check"> Calculate BMI </button>
 				<div class="describe">
 					<h3> BMI Categories </h3>
@@ -65,17 +65,17 @@
 				<div class="calorie"> Maintainance Calorie Calculator </div>
 				<div class="up"> Calculate your daily maintenance calories </div>
 				<h2> Enter your details </h2>
-				<label for="age"> Age: </label><br>
-				<input type="number" id ="age" placeholder="Enter your age" ><br><br>
+				<label for="calorie-age"> Age: </label><br>
+				<input type="number" id ="calorie-age" placeholder="Enter your age" ><br><br>
 				<label> Gender:</label><br>
 				<input type="radio" name="gender" value="Male">
 				<label> Male </label>
 				<input type="radio" name="gender" value="Female">
 				<label> Female </label><br><br>
-				<label for="height"> Height (cm): </label><br>
-				<input type="number" id="height" placeholder="Example. 170" ><br><br>
-				<label for="weight"> Weight (kg): </label><br>
-				<input type="number" id="weight" placeholder="Example. 70kg"><br><br>
+				<label for="calorie-height"> Height (cm): </label><br>
+				<input type="number" id="calorie-height" placeholder="Example. 170" ><br><br>
+				<label for="calorie-weight"> Weight (kg): </label><br>
+				<input type="number" id="calorie-weight" placeholder="Example. 70kg"><br><br>
 				<label>Activity Amount:</label><br>
 				<input type="radio" name="activity" value="light"> Light<br>
 				<input type="radio" name="activity" value="moderate"> Moderate<br>
@@ -100,17 +100,17 @@
 				<div class="protein-intake"> Protein Intake Calculator </div>
 				<div class="up"> Calculate your daily protein intake </div>
 				<h2> Enter your details </h2>
-				<label for="age"> Age: </label><br>
-				<input type="number" id ="age" placeholder="Enter your age" ><br><br>
+				<label for="protein-age"> Age: </label><br>
+				<input type="number" id ="protein-age" placeholder="Enter your age" ><br><br>
 				<label> Gender:</label><br>
 				<input type="radio" name="gender" value="Male">
 				<label> Male </label>
 				<input type="radio" name="gender" value="Female">
 				<label> Female </label><br><br>
-				<label for="height"> Height (cm): </label><br>
-				<input type="number" id="height" placeholder="Example. 170" ><br><br>
-				<label for="weight"> Weight (kg): </label><br>
-				<input type="number" id="weight" placeholder="Example. 70kg"><br><br>
+				<label for="protein-height"> Height (cm): </label><br>
+				<input type="number" id="protein-height" placeholder="Example. 170" ><br><br>
+				<label for="protein-weight"> Weight (kg): </label><br>
+				<input type="number" id="protein-weight" placeholder="Example. 70kg"><br><br>
 				<label>Activity Amount:</label><br>
 				<input type="radio" name="activity" value="light"> Light<br>
 				<input type="radio" name="activity" value="moderate"> Moderate<br>
@@ -134,17 +134,17 @@
 				<div class="carbohydrate"> Carbohydrate Intake Calculator </div>
 				<div class="up"> Calculate your daily carbohydrate intake </div>
 				<h2> Enter your details </h2>
-				<label for="age"> Age: </label><br>
-				<input type="number" id ="age" placeholder="Enter your age" ><br><br>
+				<label for="carb-age"> Age: </label><br>
+				<input type="number" id ="carb-age" placeholder="Enter your age" ><br><br>
 				<label> Gender:</label><br>
 				<input type="radio" name="gender" value="Male">
 				<label> Male </label>
 				<input type="radio" name="gender" value="Female">
 				<label> Female </label><br><br>
-				<label for="height"> Height (cm): </label><br>
-				<input type="number" id="height" placeholder="Example. 170" ><br><br>
-				<label for="weight"> Weight (kg): </label><br>
-				<input type="number" id="weight" placeholder="Example. 70kg"><br><br>
+				<label for="carb-height"> Height (cm): </label><br>
+				<input type="number" id="carb-height" placeholder="Example. 170" ><br><br>
+				<label for="carb-weight"> Weight (kg): </label><br>
+				<input type="number" id="carb-weight" placeholder="Example. 70kg"><br><br>
 				<label>Activity Amount:</label><br>
 				<input type="radio" name="activity" value="light"> Light<br>
 				<input type="radio" name="activity" value="moderate"> Moderate<br>
